@@ -1,0 +1,11 @@
+experiment,ticket_id,predicted_category,predicted_priority,actual_category,actual_priority,correct,selected_examples,estimated_input_tokens
+Dynamic Example Selection,1,Billing,High,Billing,High,True,"[1, 4, 3]",193
+Dynamic Example Selection,2,Technical Support,High,Technical Support,High,True,"[3, 4, 0]",193
+Dynamic Example Selection,3,Account Access,Medium,Account Access,Medium,True,"[0, 3, 4]",201
+Dynamic Example Selection,4,Delivery,High,Delivery,Medium,False,"[2, 1, 0]",197
+Dynamic Example Selection,5,Refund,High,Refund,High,True,"[4, 1, 0]",195
+Dynamic Example Selection,6,Account Access,Urgent,Account Access,Urgent,True,"[3, 0, 1]",188
+Dynamic Example Selection,7,General Inquiry,Low,General Inquiry,Low,True,"[1, 4, 0]",195
+Dynamic Example Selection,8,Billing,High,Billing,High,True,"[1, 4, 2]",195
+Dynamic Example Selection,9,Delivery,High,Delivery,High,True,"[2, 1, 4]",198
+Dynamic Example Selection,10,Refund,High,Refund,Medium,False,"[4, 1, 0]",201

@@ -1,0 +1,21 @@
+experiment,ticket_id,predicted_category,predicted_priority,actual_category,actual_priority,correct,estimated_input_tokens
+Reversed Example Order,1,Billing,High,Billing,High,True,190
+Reversed Example Order,2,Technical Support,High,Technical Support,High,True,190
+Reversed Example Order,3,Account Access,Medium,Account Access,Medium,True,198
+Reversed Example Order,4,Delivery,High,Delivery,Medium,False,197
+Reversed Example Order,5,Refund,High,Refund,High,True,193
+Reversed Example Order,6,Account Access,High,Account Access,Urgent,False,188
+Reversed Example Order,7,General Inquiry,Low,General Inquiry,Low,True,193
+Reversed Example Order,8,Billing,High,Billing,High,True,193
+Reversed Example Order,9,Delivery,High,Delivery,High,True,195
+Reversed Example Order,10,Refund,Medium,Refund,Medium,True,198
+One Incorrect Example,1,Billing,High,Billing,High,True,206
+One Incorrect Example,2,Technical Support,High,Technical Support,High,True,206
+One Incorrect Example,3,Account Access,Medium,Account Access,Medium,True,214
+One Incorrect Example,4,Delivery,High,Delivery,Medium,False,212
+One Incorrect Example,5,Refund,Medium,Refund,High,False,208
+One Incorrect Example,6,Account Access,High,Account Access,Urgent,False,203
+One Incorrect Example,7,General Inquiry,Low,General Inquiry,Low,True,208
+One Incorrect Example,8,Billing,High,Billing,High,True,208
+One Incorrect Example,9,Delivery,High,Delivery,High,True,211
+One Incorrect Example,10,Refund,Medium,Refund,Medium,True,214

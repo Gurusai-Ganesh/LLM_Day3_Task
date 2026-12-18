@@ -1,0 +1,4 @@
+experiment,category_accuracy,priority_accuracy,exact_accuracy,average_tokens
+Few-Shot 2 Examples,100.0,70.0,70.0,176.6
+Few-Shot 3 Examples,100.0,80.0,80.0,193.5
+Few-Shot 5 Examples,100.0,80.0,80.0,229.8
