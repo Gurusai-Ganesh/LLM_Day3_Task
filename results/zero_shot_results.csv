@@ -1,0 +1,31 @@
+experiment,ticket_id,predicted_category,predicted_priority,actual_category,actual_priority,correct,estimated_input_tokens
+Zero-Shot v1,1,Billing,High,Billing,High,True,133
+Zero-Shot v1,2,Technical Support,High,Technical Support,High,True,133
+Zero-Shot v1,3,Account Access,Medium,Account Access,Medium,True,141
+Zero-Shot v1,4,Delivery,Medium,Delivery,Medium,True,140
+Zero-Shot v1,5,Refund,Low,Refund,High,False,136
+Zero-Shot v1,6,Account Access,Urgent,Account Access,Urgent,True,130
+Zero-Shot v1,7,General Inquiry,Low,General Inquiry,Low,True,136
+Zero-Shot v1,8,Billing,High,Billing,High,True,136
+Zero-Shot v1,9,Delivery,Medium,Delivery,High,False,138
+Zero-Shot v1,10,Refund,Low,Refund,Medium,False,141
+Zero-Shot v2,1,Billing,High,Billing,High,True,120
+Zero-Shot v2,2,Technical Support,High,Technical Support,High,True,120
+Zero-Shot v2,3,Account Access,Medium,Account Access,Medium,True,128
+Zero-Shot v2,4,Delivery,Medium,Delivery,Medium,True,127
+Zero-Shot v2,5,Refund,High,Refund,High,True,123
+Zero-Shot v2,6,,High,Account Access,Urgent,False,117
+Zero-Shot v2,7,General Inquiry,Low,General Inquiry,Low,True,123
+Zero-Shot v2,8,Technical Support,High,Billing,High,False,123
+Zero-Shot v2,9,Delivery,Medium,Delivery,High,False,125
+Zero-Shot v2,10,Refund,Medium,Refund,Medium,True,128
+Zero-Shot v3,1,Billing,Medium,Billing,High,False,65
+Zero-Shot v3,2,Billing,Medium,Technical Support,High,False,65
+Zero-Shot v3,3,Technical Support,Medium,Account Access,Medium,False,73
+Zero-Shot v3,4,Delivery,Medium,Delivery,Medium,True,72
+Zero-Shot v3,5,Refund,Medium,Refund,High,False,68
+Zero-Shot v3,6,Account Access,High,Account Access,Urgent,False,63
+Zero-Shot v3,7,General Inquiry,Low,General Inquiry,Low,True,68
+Zero-Shot v3,8,Billing,Medium,Billing,High,False,68
+Zero-Shot v3,9,Delivery,Medium,Delivery,High,False,71
+Zero-Shot v3,10,Refund,Medium,Refund,Medium,True,73

@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "text": "I was charged twice for the same purchase.",
+        "category": "Billing",
+        "priority": "High"
+    },
+    {
+        "id": 2,
+        "text": "My application crashes whenever I open the dashboard.",
+        "category": "Technical Support",
+        "priority": "High"
+    },
+    {
+        "id": 3,
+        "text": "I cannot log into my account because my password reset link is not working.",
+        "category": "Account Access",
+        "priority": "Medium"
+    },
+    {
+        "id": 4,
+        "text": "My order has not arrived even though the expected delivery date has passed.",
+        "category": "Delivery",
+        "priority": "Medium"
+    },
+    {
+        "id": 5,
+        "text": "I received a damaged product and want my money back.",
+        "category": "Refund",
+        "priority": "High"
+    },
+    {
+        "id": 6,
+        "text": "Someone accessed my account without permission.",
+        "category": "Account Access",
+        "priority": "Urgent"
+    },
+    {
+        "id": 7,
+        "text": "I want to know whether your company provides student discounts.",
+        "category": "General Inquiry",
+        "priority": "Low"
+    },
+    {
+        "id": 8,
+        "text": "My payment was deducted but the order was not created.",
+        "category": "Billing",
+        "priority": "High"
+    },
+    {
+        "id": 9,
+        "text": "The tracking page says delivered but I have not received my package.",
+        "category": "Delivery",
+        "priority": "High"
+    },
+    {
+        "id": 10,
+        "text": "I want to cancel my subscription and receive a refund for the unused period.",
+        "category": "Refund",
+        "priority": "Medium"
+    }
+]

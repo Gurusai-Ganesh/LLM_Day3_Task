@@ -1,0 +1,31 @@
+experiment,ticket_id,predicted_category,predicted_priority,actual_category,actual_priority,correct,estimated_input_tokens
+Few-Shot 2 Examples,1,Billing,High,Billing,High,True,173
+Few-Shot 2 Examples,2,Technical Support,High,Technical Support,High,True,173
+Few-Shot 2 Examples,3,Account Access,Medium,Account Access,Medium,True,181
+Few-Shot 2 Examples,4,Delivery,High,Delivery,Medium,False,180
+Few-Shot 2 Examples,5,Refund,High,Refund,High,True,176
+Few-Shot 2 Examples,6,Account Access,High,Account Access,Urgent,False,171
+Few-Shot 2 Examples,7,General Inquiry,Low,General Inquiry,Low,True,176
+Few-Shot 2 Examples,8,Billing,High,Billing,High,True,176
+Few-Shot 2 Examples,9,Delivery,Medium,Delivery,High,False,179
+Few-Shot 2 Examples,10,Refund,Medium,Refund,Medium,True,181
+Few-Shot 3 Examples,1,Billing,High,Billing,High,True,190
+Few-Shot 3 Examples,2,Technical Support,High,Technical Support,High,True,190
+Few-Shot 3 Examples,3,Account Access,Medium,Account Access,Medium,True,198
+Few-Shot 3 Examples,4,Delivery,High,Delivery,Medium,False,197
+Few-Shot 3 Examples,5,Refund,High,Refund,High,True,193
+Few-Shot 3 Examples,6,Account Access,High,Account Access,Urgent,False,188
+Few-Shot 3 Examples,7,General Inquiry,Low,General Inquiry,Low,True,193
+Few-Shot 3 Examples,8,Billing,High,Billing,High,True,193
+Few-Shot 3 Examples,9,Delivery,High,Delivery,High,True,195
+Few-Shot 3 Examples,10,Refund,Medium,Refund,Medium,True,198
+Few-Shot 5 Examples,1,Billing,High,Billing,High,True,227
+Few-Shot 5 Examples,2,Technical Support,High,Technical Support,High,True,227
+Few-Shot 5 Examples,3,Account Access,Medium,Account Access,Medium,True,234
+Few-Shot 5 Examples,4,Delivery,High,Delivery,Medium,False,233
+Few-Shot 5 Examples,5,Refund,High,Refund,High,True,229
+Few-Shot 5 Examples,6,Account Access,Urgent,Account Access,Urgent,True,224
+Few-Shot 5 Examples,7,General Inquiry,Low,General Inquiry,Low,True,229
+Few-Shot 5 Examples,8,Billing,High,Billing,High,True,229
+Few-Shot 5 Examples,9,Delivery,High,Delivery,High,True,232
+Few-Shot 5 Examples,10,Refund,High,Refund,Medium,False,234
